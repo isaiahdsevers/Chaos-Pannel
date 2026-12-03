@@ -1,0 +1,22 @@
+{
+  "name": "pc-chaos-panel",
+  "productName": "PC Chaos Panel",
+  "version": "1.0.0",
+  "description": "A giant dashboard of ridiculous, entertaining (and actually functional) controls for your Windows PC.",
+  "main": "src/main.js",
+  "private": true,
+  "scripts": {
+    "postinstall": "node scripts/build-native.js && node scripts/make-icon.js",
+    "build:native": "node scripts/build-native.js",
+    "build:icon": "node scripts/make-icon.js",
+    "start": "electron .",
+    "package": "node scripts/package.js"
+  },
+  "devDependencies": {
+    "electron": "33.2.1",
+    "resedit": "^2.0.3"
+  },
+  "allowScripts": {
+    "electron@33.2.1": true
+  }
+}
